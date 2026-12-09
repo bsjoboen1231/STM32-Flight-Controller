@@ -1,8 +1,8 @@
 # STM32F405 Flight Controller
 
-The STM32F405 Flight Controller is a custom avionics platform based on the STM32F405 microcontroller, with planned support for the open-source firmware [INAV](https://github.com/iNavFlight/inav).
+Designing a custom STM32 Flight Controller, based on an ICM-42688-P IMU and DPS368 Barometer, made for a fixed-wing drone through KiCad. Planning on designing hardware compatible with the firmware, [INAV](https://github.com/iNavFlight/inav).
 
-This project was independently developed to gain practical experience in PCB design, embedded systems, power electronics, sensor integration, and avionics hardware development.
+This flight controller is being independently developed to gain practical experience in PCB design, embedded systems, power electronics, and power distribution
 
 **Current Status: Revision 1.0 — In Development**
 
@@ -27,6 +27,7 @@ This project was independently developed to gain practical experience in PCB des
 
 | Interface | Quantity | Purpose |
 | --- | --- | --- |
+| MOTOR INPUTS | 8 | 6 Servo inputs and 2 ESC inputs  |
 | UART | 6 | Serial peripherals |
 | I2C | 2 | Onboard sensors and external peripherals |
 | SPI | 1 | Data storage |
@@ -37,7 +38,7 @@ This project was independently developed to gain practical experience in PCB des
 
 ## Connectors
 
-The board incorporates dedicated connectors for serial communication, external sensors, analog inputs, programmable GPIO, and debugging.
+This board incorporates external connectors to make the board more general purpose, and enables the use of external sensors and debugging through SWD.
 
 ## PCB Design
 
@@ -70,7 +71,7 @@ KiCad project files, schematics, Gerber files, and the bill of materials will be
 
 - [x] Component selection
 - [x] MCU peripheral configuration
-- [x] Core schematic design
+- [ ] Core schematic design
 - [ ] Final schematic verification
 - [ ] PCB layout
 - [ ] Manufacturing and assembly
